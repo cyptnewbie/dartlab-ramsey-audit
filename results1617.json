@@ -1,0 +1,161 @@
+{
+ "engine": {
+  "3": {
+   "status": "COUNTEREXAMPLE",
+   "red_edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "colourings_examined": 2,
+   "formal_kernel_verified": false,
+   "seconds": 2.6e-05,
+   "witness_valid_oracle": true
+  },
+  "4": {
+   "status": "COUNTEREXAMPLE",
+   "red_edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "colourings_examined": 7,
+   "formal_kernel_verified": false,
+   "seconds": 2.4e-05,
+   "witness_valid_oracle": true
+  },
+  "5": {
+   "status": "COUNTEREXAMPLE",
+   "red_edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "colourings_examined": 111,
+   "formal_kernel_verified": false,
+   "seconds": 0.000109,
+   "witness_valid_oracle": true
+  },
+  "6": {
+   "status": "EXHAUSTED",
+   "red_edges": [],
+   "colourings_examined": 16384,
+   "formal_kernel_verified": false,
+   "seconds": 0.013029,
+   "witness_valid_oracle": null
+  }
+ },
+ "oracle": {
+  "3": {
+   "labelled_colourings": 8,
+   "valid_labelled": 6,
+   "valid_modulo_reversal_even_masks": 3,
+   "symmetry_factor_exactly_2": true
+  },
+  "4": {
+   "labelled_colourings": 64,
+   "valid_labelled": 18,
+   "valid_modulo_reversal_even_masks": 9,
+   "symmetry_factor_exactly_2": true
+  },
+  "5": {
+   "labelled_colourings": 1024,
+   "valid_labelled": 12,
+   "valid_modulo_reversal_even_masks": 6,
+   "symmetry_factor_exactly_2": true
+  },
+  "6": {
+   "labelled_colourings": 32768,
+   "valid_labelled": 0,
+   "valid_modulo_reversal_even_masks": 0,
+   "symmetry_factor_exactly_2": true
+  }
+ },
+ "extension": {
+  "7": {
+   "valid_labelled_backtracking": 0,
+   "seconds": 0.01,
+   "engine": "refuses (cap 6)"
+  },
+  "8": {
+   "valid_labelled_backtracking": 0,
+   "seconds": 0.038,
+   "engine": "refuses (cap 6)"
+  }
+ },
+ "input_contract": {
+  "n=2": {
+   "error": "ValueError: Only 3 through 6 vertices supported"
+  },
+  "n=7": {
+   "error": "ValueError: Only 3 through 6 vertices supported"
+  },
+  "bool": {
+   "error": "ValueError: Integer nodes required"
+  },
+  "float": {
+   "error": "ValueError: Integer nodes required"
+  },
+  "str": {
+   "error": "ValueError: Integer nodes required"
+  },
+  "missing": {
+   "error": "ValueError: Integer nodes required"
+  },
+  "extra_key": {
+   "result": {
+    "status": "COUNTEREXAMPLE",
+    "red_edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "colourings_examined": 111,
+    "formal_kernel_verified": false
+   }
+  },
+  "non_dict": {
+   "error": "ValueError: Expected mapping"
+  }
+ }
+}

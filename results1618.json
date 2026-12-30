@@ -1,0 +1,118 @@
+{
+ "matched_baseline": {
+  "3": {
+   "random_trials": 20000,
+   "random_successes": 14977,
+   "random_success_rate": 0.74885,
+   "random_trials_to_first_success": 1,
+   "baseline_success_within_budget": {
+    "10": true,
+    "100": true,
+    "1000": true
+   },
+   "genome_status": "COUNTEREXAMPLE",
+   "genome_calls": 1,
+   "genome_colourings_examined": 2,
+   "genome_seconds": 3.1e-05,
+   "genome_decision_correct": true
+  },
+  "4": {
+   "random_trials": 20000,
+   "random_successes": 5675,
+   "random_success_rate": 0.28375,
+   "random_trials_to_first_success": 2,
+   "baseline_success_within_budget": {
+    "10": true,
+    "100": true,
+    "1000": true
+   },
+   "genome_status": "COUNTEREXAMPLE",
+   "genome_calls": 1,
+   "genome_colourings_examined": 7,
+   "genome_seconds": 5.4e-05,
+   "genome_decision_correct": true
+  },
+  "5": {
+   "random_trials": 20000,
+   "random_successes": 209,
+   "random_success_rate": 0.01045,
+   "random_trials_to_first_success": 84,
+   "baseline_success_within_budget": {
+    "10": false,
+    "100": true,
+    "1000": true
+   },
+   "genome_status": "COUNTEREXAMPLE",
+   "genome_calls": 1,
+   "genome_colourings_examined": 111,
+   "genome_seconds": 0.000124,
+   "genome_decision_correct": true
+  },
+  "6": {
+   "random_trials": 20000,
+   "random_successes": 0,
+   "random_success_rate": 0.0,
+   "random_trials_to_first_success": null,
+   "baseline_success_within_budget": {
+    "10": false,
+    "100": false,
+    "1000": false
+   },
+   "genome_status": "EXHAUSTED",
+   "genome_calls": 1,
+   "genome_colourings_examined": 16384,
+   "genome_seconds": 0.012848,
+   "genome_decision_correct": true
+  }
+ },
+ "workflow": {
+  "witness_red_edges": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "red_connectivity": {
+   "component_sizes": [
+    5
+   ],
+   "largest_component_fraction_original": 1.0,
+   "scope": "undirected static connectivity, not service availability"
+  },
+  "blue_connectivity": {
+   "component_sizes": [
+    5
+   ],
+   "largest_component_fraction_original": 1.0,
+   "scope": "undirected static connectivity, not service availability"
+  },
+  "queue_model_illustrative": {
+   "utilization": 0.555,
+   "stable": true,
+   "mean_wait_queue": 0.006235955056179776,
+   "mean_system_time": 0.011235955056179775,
+   "model": "stationary M/M/1"
+  },
+  "integration_notes": [
+   "ramsey returns red_edges as list-of-lists; connectivity.graph accepts that shape directly (no adapter).",
+   "ramsey has no s,t parameters: asymmetric Ramsey questions cannot be posed to the engine at all.",
+   "colourings_examined counts even masks only (modulo colour reversal); an agent comparing it to 2^(n choose 2) will under-report search effort by exactly 2x."
+  ]
+ }
+}
